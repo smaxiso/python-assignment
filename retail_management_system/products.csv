@@ -1,0 +1,31 @@
+Product_ID,Name,Category,Price,Stock_Qty
+P101,Laptop,Electronics,45000,15
+P102,Mouse,Accessories,500,50
+P103,Keyboard,Accessories,1200,30
+P104,Smartphone,Electronics,25000,20
+P105,Headphones,Audio,2000,25
+P106,SmartWatch,Wearables,5000,10
+P107,Tablet,Electronics,30000,12
+P108,Wireless Charger,Accessories,1500,40
+P109,Monitor,Electronics,18000,8
+P110,USB Cable,Accessories,200,100
+P111,Webcam,Electronics,3500,22
+P112,Speakers,Audio,4500,18
+P113,Gaming Mouse,Accessories,2500,35
+P114,Mechanical Keyboard,Accessories,3500,25
+P115,Earbuds,Audio,1800,60
+P116,Microphone,Audio,5500,15
+P117,Router,Electronics,3200,20
+P118,External HDD,Electronics,5800,28
+P119,Power Bank,Accessories,1200,45
+P120,HDMI Cable,Accessories,350,80
+P121,Smart Band,Wearables,2500,32
+P122,Bluetooth Speaker,Audio,3800,27
+P123,Laptop Stand,Accessories,850,38
+P124,Desk Lamp,Home,1900,24
+P125,Webcam Cover,Accessories,150,120
+P126,Phone Case,Accessories,450,95
+P127,Screen Protector,Accessories,250,110
+P128,SSD Drive,Electronics,8500,16
+P129,Printer,Electronics,12000,7
+P130,Gaming Headset,Audio,6500,14
